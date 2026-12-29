@@ -1,0 +1,21 @@
+{
+  "protocol.md": "34f103b5ccff79e169fd9efa5a0952f5b5ffa4e45f40f6c425a84f2f0966d20c",
+  "data.py": "353820c089e2c2dd5e4cf6cadff30600c6bae17e95d472c841b449ed45df410b",
+  "render.py": "a57837b345828792ca2b4a87f3be03cf62bcc762b629552646282ec8b16b68c4",
+  "evaluate.py": "3a7fd161ccb5098ad7b03b97bf12b380a0ec3d82ee5ac4b5f7fe3f09c12e8bac",
+  "stats.py": "6c5358f30110ffd5427b60cbe8b37cda7a0839523409dee44953c40fcab9f063",
+  "sld_transfer.py": "13d3b5e32b6b63f55e370b3dca862600bf5dd0a3a6045388f029efaf763f40da",
+  "sld_stats.py": "9be74c35c145acd1328aa79b3d869025e3fcfa54fbca4aa95aa5a6cf2091b031",
+  "../comparison/evaluate.py": "55b03515a6253baeb66cee4bc23ad476d8daa992fd45b69977202612345cccac",
+  "../comparison/sld.py": "fc428078d81a149568747ad0504616ce5e9674f418c2b0318e9bedca0d5887a6",
+  "../comparison/niels.py": "01b0efe4dd24685be40ccaf7ea7e467af7b17a3ec4cf0a13c017811bdcee70dd",
+  "../examples.py": "fe3d3ce1f2d3a9c41b4495f988b9d65697e31b6b6091baaf8b444556e82a55e3",
+  "../method.py": "b827cc53b008bec4835e71ac11eb5c0a5cf2178823ab35738f46e20745854749",
+  "../baselines.py": "ab2a5c7f387f9998deddac0fb503fb570fdd386dafb2a2709c2b85a871452739",
+  "../recover.py": "81cd9d237aad374131277623f0800cb359181bc0354b8a9bb2d3337a40393a7b",
+  "../fast_seed.py": "099c14564a469a0c841e6114e11ae77c10fd258a8ed64a293699161ecf0c7b6c",
+  "../coverage.cpp": "6473a80998f00c4e26c6f70ddcafe3939cabe0082edf20bf73d8bd71b42a8c7d",
+  "../gap.py": "6ddbc82022b9aec15cd3366ef37d1fe786e6f46a8dd20fe4876c7e6327da3a92",
+  "../optimize.cpp": "a3db92aef133d009795e497dc97f8e212d71ec632555af51d09317755779093c",
+  "../distance.cpp": "5af8d39f241d89793c2a8cc5ac80e26ef2838ca355d430225d19b2db53f98eb6"
+}

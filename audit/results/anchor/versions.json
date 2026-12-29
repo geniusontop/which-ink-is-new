@@ -1,0 +1,21 @@
+{
+  "seed": 920731,
+  "sources": {
+    "audit/anchor_stress.py": "53244bbb2342670fd7b5040f74acdf5b293386c6ec883f4b4f711e65500f4e60",
+    "comparison/niels.py": "01b0efe4dd24685be40ccaf7ea7e467af7b17a3ec4cf0a13c017811bdcee70dd",
+    "baselines.py": "ab2a5c7f387f9998deddac0fb503fb570fdd386dafb2a2709c2b85a871452739",
+    "method.py": "b827cc53b008bec4835e71ac11eb5c0a5cf2178823ab35738f46e20745854749",
+    "recover.py": "81cd9d237aad374131277623f0800cb359181bc0354b8a9bb2d3337a40393a7b",
+    "bridge_fit.py": "251236f6af9d824995141fa34e7973185d4b2c37a0777b1248765cc6f51c340e",
+    "camera_fit.py": "2ff9344d28525c0635105d0afb8b9e62f90bbcfd20325b186054e86eeca0fae2",
+    "gap.py": "6ddbc82022b9aec15cd3366ef37d1fe786e6f46a8dd20fe4876c7e6327da3a92",
+    "fast_seed.py": "099c14564a469a0c841e6114e11ae77c10fd258a8ed64a293699161ecf0c7b6c",
+    "distance.cpp": "5af8d39f241d89793c2a8cc5ac80e26ef2838ca355d430225d19b2db53f98eb6",
+    "optimize.cpp": "a3db92aef133d009795e497dc97f8e212d71ec632555af51d09317755779093c",
+    "coverage.cpp": "6473a80998f00c4e26c6f70ddcafe3939cabe0082edf20bf73d8bd71b42a8c7d"
+  },
+  "outputs": {
+    "raw.csv": "ccb18a3663ffb3e1e0b0b2821ebc503428bffe232ca2947e8ac3ebf79a08e9f8",
+    "summary.csv": "c0689d15388f0609643f090d925e538dd1bb714a2bb739a6bd2c5dd28cf4a1d1"
+  }
+}

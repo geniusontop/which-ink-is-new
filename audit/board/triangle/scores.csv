@@ -1,0 +1,7 @@
+visibility,track,interval,start,end,line,cubic,local,global_fit,base,repair,camera,status,branches,states,repeated,local_status
+standard,tip,additional,52,59,0.49435848,0.54319857,0.27454627,0.27454627,0.27454631,0.27454631,0.27454631,ok,1,2,0,ok
+standard,tip,primary,123,146,9.82062698,4.44202982,8.39154680,8.39154680,47.18806035,47.18806035,3.25315223,ok,1,2,0,ok
+standard,tip,occluded,62,111,,,,,,,,ok,1,2,0,ok
+standard,alt,additional,52,59,0.33024136,0.31988630,0.37079301,0.37079301,0.37079326,0.37079326,0.37079326,ok,1,2,0,ok
+standard,alt,primary,123,146,9.95362223,4.58179783,8.37832592,8.37832592,47.60248835,47.60248835,2.17486615,ok,1,2,0,ok
+standard,alt,occluded,62,111,,,,,,,,ok,1,2,0,ok
